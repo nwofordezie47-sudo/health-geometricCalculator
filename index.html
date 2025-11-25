@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geometry & BMI Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Geometry & Health Calculator</h1>
+        
+        <div class="calculator-grid">
+            <div class="calculator-card">
+                <h2>Circle</h2>
+                <div class="input-group">
+                    <label>Radius:</label>
+                    <input type="number" id="circleRadius" placeholder="Enter radius">
+                </div>
+                <button onclick="calculateCircle()">Calculate Area</button>
+                <div class="result" id="circleResult"></div>
+            </div>
+
+            <div class="calculator-card">
+                <h2>Square</h2>
+                <div class="input-group">
+                    <label>Side Length:</label>
+                    <input type="number" id="squareSide" placeholder="Enter side length">
+                </div>
+                <button onclick="calculateSquare()">Calculate Area</button>
+                <div class="result" id="squareResult"></div>
+            </div>
+
+            <div class="calculator-card">
+                <h2>Triangle</h2>
+                <div class="input-group">
+                    <label>Base:</label>
+                    <input type="number" id="triangleBase" placeholder="Enter base">
+                </div>
+                <div class="input-group">
+                    <label>Height:</label>
+                    <input type="number" id="triangleHeight" placeholder="Enter height">
+                </div>
+                <button onclick="calculateTriangle()">Calculate Area</button>
+                <div class="result" id="triangleResult"></div>
+            </div>
+
+            <div class="calculator-card">
+                <h2>Parallelogram</h2>
+                <div class="input-group">
+                    <label>Base:</label>
+                    <input type="number" id="parallelogramBase" placeholder="Enter base">
+                </div>
+                <div class="input-group">
+                    <label>Height:</label>
+                    <input type="number" id="parallelogramHeight" placeholder="Enter height">
+                </div>
+                <button onclick="calculateParallelogram()">Calculate Area</button>
+                <div class="result" id="parallelogramResult"></div>
+            </div>
+
+            <div class="calculator-card">
+                <h2>Rhombus</h2>
+                <div class="input-group">
+                    <label>Diagonal 1:</label>
+                    <input type="number" id="rhombusD1" placeholder="Enter first diagonal">
+                </div>
+                <div class="input-group">
+                    <label>Diagonal 2:</label>
+                    <input type="number" id="rhombusD2" placeholder="Enter second diagonal">
+                </div>
+                <button onclick="calculateRhombus()">Calculate Area</button>
+                <div class="result" id="rhombusResult"></div>
+            </div>
+
+            <div class="calculator-card">
+                <h2>Trapezium</h2>
+                <div class="input-group">
+                    <label>Parallel Side A:</label>
+                    <input type="number" id="trapeziumA" placeholder="Enter side a">
+                </div>
+                <div class="input-group">
+                    <label>Parallel Side B:</label>
+                    <input type="number" id="trapeziumB" placeholder="Enter side b">
+                </div>
+                <div class="input-group">
+                    <label>Height:</label>
+                    <input type="number" id="trapeziumH" placeholder="Enter height">
+                </div>
+                <button onclick="calculateTrapezium()">Calculate Area</button>
+                <div class="result" id="trapeziumResult"></div>
+            </div>
+
+            <div class="calculator-card">
+                <h2>Cyclic Quadrilateral</h2>
+                <div class="input-group">
+                    <label>Side A:</label>
+                    <input type="number" id="cyclicA" placeholder="Enter side a">
+                </div>
+                <div class="input-group">
+                    <label>Side B:</label>
+                    <input type="number" id="cyclicB" placeholder="Enter side b">
+                </div>
+                <div class="input-group">
+                    <label>Side C:</label>
+                    <input type="number" id="cyclicC" placeholder="Enter side c">
+                </div>
+                <div class="input-group">
+                    <label>Side D:</label>
+                    <input type="number" id="cyclicD" placeholder="Enter side d">
+                </div>
+                <button onclick="calculateCyclic()">Calculate Area</button>
+                <div class="result" id="cyclicResult"></div>
+            </div>
+
+            <div class="calculator-card">
+                <h2>Body Mass Index</h2>
+                <div class="input-group">
+                    <label>Weight (kg):</label>
+                    <input type="number" id="bmiWeight" placeholder="Enter weight in kg">
+                </div>
+                <div class="input-group">
+                    <label>Height (m):</label>
+                    <input type="number" step="0.01" id="bmiHeight" placeholder="Enter height in meters">
+                </div>
+                <button onclick="calculateBMI()">Calculate BMI</button>
+                <div class="result" id="bmiResult"></div>
+            </div>
+        </div>
+    </div>
+                <script src="./script.js"></script>
+</body>
+</html>
